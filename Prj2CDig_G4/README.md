@@ -1,8 +1,5 @@
 # Prj2CDig — Grupo 4: controle no espaço de estados com canal integral, anti-windup e observador de perturbações senoidais
 
-ENE0167 Controle Digital, Prof. Adolfo Bauchspiess.
-Geraldo Teixeira do Nascimento Filho (202024740).
-
 - **Relatório:** [`relatorio/rPrj2CDig_Geraldo.pdf`](relatorio/rPrj2CDig_Geraldo.pdf)
 - **Vídeo de apresentação:** <https://drive.google.com/drive/folders/1wKQ21_-rRW2Orebmv5vCblgGK4YHsTIL>
 
