@@ -1,0 +1,22 @@
+// Gerado pelo prj2_g4.m (Prj2CDig, Grupo 4). Nao edite a mao: rode a secao 7 de novo.
+// Modelo: Kp=0.0517343 Tz=108.275 Tp1=131.113 Tp2=25.084 Td=1.666 | Ts=0.83 s
+// Controlador: zeta=0.5169 wn=0.0850 rad/s | Observador: fo=6
+#define P2_TS   0.82999999999999996
+#define P2_KP   0.051734299999999997
+#define P2_TP1  131.113
+#define P2_TP2  25.084
+#define P2_AM   0.21539390166841141
+#define P2_BM   0.78460609833158856
+#define P2_K1   -0.86651482705726279
+#define P2_K2   -16.995811831184408
+#define P2_K3   636.35336902533527
+#define P2_K4   0.11004791570701809
+#define P2_KI   0.11004791570701809
+#define P2_NB   3.3811610342933327
+#define P2_L1   758.14483168462118
+#define P2_L2   -9.0358586617370875
+#define P2_L3   0.74624499004546418
+#define P2_L4   0.38261643457590511
+#define P2_LO1  69.293459297774007
+#define P2_LO2  66.387524022012713
+#define P2_C2   1.9970496967922342

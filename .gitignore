@@ -1,0 +1,10 @@
+# material interno (nao vai para o repositorio)
+_interno/
+# caches e arquivos gerados
+__pycache__/
+*.pyc
+slprj/
+*.slxc
+*.asv
+*.exe
+prj2_g4_firmware/build/
