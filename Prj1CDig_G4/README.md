@@ -1,8 +1,5 @@
 # Prj1CDig — Grupo 4: Controle PI Anti-Windup Discreto de Processo Térmico
 
-ENE0167 Controle Digital, Prof. Adolfo Bauchspiess.
-Geraldo Teixeira do Nascimento Filho (202024740).
-
 - **Relatório:** [`1_relatorio/Relatorio_Prj1CDig_G4.pdf`](1_relatorio/Relatorio_Prj1CDig_G4.pdf)
 - **Vídeo de apresentação:** <https://drive.google.com/drive/folders/1mlrJ3WY9TZ99xGizxJLSbfMgeU8wKW8y>
 
