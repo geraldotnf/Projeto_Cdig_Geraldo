@@ -1,0 +1,9 @@
+{
+  "Kp": 0.0517343,
+  "Tz": 108.275,
+  "Tp1": 131.113,
+  "Tp2": 25.084,
+  "Td": 1.666,
+  "Ta_medio": 31.06,
+  "origem": "prj1_g4.m (procest), particao i=12, fit val 95.02 %, PRBS prbs_g4_2026-10-26_16-12-27.csv, transit 600 s, Ta subtraida"
+}
